@@ -12,7 +12,7 @@ This repository contains my solutions to five mandatory HackerRank programming p
 - **Programming Language:** Python 3
 
 ## HackerRank Profile
-Add your public HackerRank profile link here.
+[Visit My HackerRank Profile](https://www.hackerrank.com/profile/sangeetabadagi19)
 
 ## Problems Solved
 
@@ -25,10 +25,18 @@ Add your public HackerRank profile link here.
 | 5 | Sparse Arrays | Hash Maps | O(N + Q) expected | O(N) |
 
 ## Accepted Submissions
-Screenshots of all five accepted HackerRank submissions will be added here.
+All five mandatory HackerRank problems have been successfully solved and accepted. Screenshots are available in the Screenshots folder.
+
+- Diagonal Difference
+- Dynamic Array
+- Time Conversion
+- Compare the Triplets
+- Sparse Arrays
 
 ## HackerRank Skill Badges
-Screenshots of earned HackerRank skill badges will be added here.
+Achieved 3-Star in Problem Solving.
+
+![3-Star Problem Solving Badge](Screenshots/06-Problem-Solving-3-Star-Badge.png)
 
 ## Learning Outcomes
 - Practiced Python programming.
@@ -36,11 +44,27 @@ Screenshots of earned HackerRank skill badges will be added here.
 - Used nested lists and hash maps.
 - Improved problem-solving skills.
 - Analyzed time and space complexity.
+- Achieved a 3-Star Problem Solving badge on HackerRank.
 
 ## Repository Structure
-- Diagonal-Difference/
-- Dynamic-Array/
-- Time-Conversion/
-- Compare-the-Triplets/
-- Sparse-Arrays/
-- README.md
+```text
+HackerRank-3rdSem-Portfolio/
+├── Diagonal-Difference/
+│   └── solution.py
+├── Dynamic-Array/
+│   └── solution.py
+├── Time-Conversion/
+│   └── solution.py
+├── Compare-the-Triplets/
+│   └── solution.py
+├── Sparse-Arrays/
+│   └── solution.py
+├── Screenshots/
+│   ├── 01-Diagonal-Difference.png
+│   ├── 02-Dynamic-Array.png
+│   ├── 03-Time-Conversion.png
+│   ├── 04-Compare-the-Triplets.png
+│   ├── 05-Sparse-Arrays.png
+│   └── 06-Problem-Solving-3-Star-Badge.png
+└── README.md
+```
